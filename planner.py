@@ -34,7 +34,7 @@ class planner:
          # Laser_sig set based on the robot radius of 0.34m, Because our 
          # Robot is 0.34 meters, we set laser sig to 0.2 to allow sufficient propogation
          # Of cost map to prevent robot from colliding with obstacles.
-        self.m_utilites=mapManipulator(laser_sig=0.2)
+        self.m_utilites=mapManipulator(laser_sig=0.2) #Laser sig was tuned to 0.35 for our in lab demonstration. It was interesting to see how large the difference it made.
             
         self.costMap=self.m_utilites.make_likelihood_field()
         
